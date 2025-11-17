@@ -1,0 +1,4 @@
+﻿  Source.cpp
+C:\Users\User\source\repos\Library Management system\Source.cpp(794,21): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\User\source\repos\Library Management system\Source.cpp(825,25): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Library Management system.vcxproj -> C:\Users\User\source\repos\Library Management system\x64\Debug\Library Management system.exe
